@@ -13,12 +13,12 @@ Ever wanted to use different username and email addresses for your commits at wo
 - ✅ **Detailed Comparison Tooltips** - Hover over the status bar to see:
   - When in sync: Confirmation message with quick action hints
   - When out of sync: Side-by-side comparison showing exactly what differs (username, email, signing key)
-  ![alt text](https://raw.githubusercontent.com/koldikov/git-deep-forge/main/images/marketplace/statusbar-tooltip.png)
+  ![alt text](https://raw.githubusercontent.com/TermiteMotor/git-deep-forge/main/images/marketplace/statusbar-tooltip.png)
 - ✅ **Profile Validation** - Validate profiles before applying them to ensure email format and git compatibility
 - ✅ **Robust Error Handling** - Gracefully handles profiles with missing or invalid fields
 - ✅ **Command Palette Access** - All commands available via Command Palette when status bar is crowded
 
-![demo](https://raw.githubusercontent.com/koldikov/git-deep-forge/main/images/marketplace/demo.gif)
+![demo](https://raw.githubusercontent.com/TermiteMotor/git-deep-forge/main/images/marketplace/demo.gif)
 
 ## Usage
 
@@ -26,7 +26,7 @@ Ever wanted to use different username and email addresses for your commits at wo
 
 Once you install extension, click on 'Git Config Profiles' on the VSCode Status Bar and define few profiles.
 
-![status bar](https://raw.githubusercontent.com/koldikov/git-deep-forge/main/images/marketplace/statusbar.png)
+![status bar](https://raw.githubusercontent.com/TermiteMotor/git-deep-forge/main/images/marketplace/statusbar.png)
 
 > Profiles are stored in your global user settings so they are available across all workspaces, but remain private to you.
 
@@ -34,11 +34,11 @@ Once you install extension, click on 'Git Config Profiles' on the VSCode Status 
 
 Click on the status bar and if you have profiles you will presented with a dialog as below.
 
-![status bar picker](https://raw.githubusercontent.com/koldikov/git-deep-forge/main/images/marketplace/statusbar-picker.png)
+![status bar picker](https://raw.githubusercontent.com/TermiteMotor/git-deep-forge/main/images/marketplace/statusbar-picker.png)
 
 Click `Pick a profile` and then select a profile you need.
 
-![picker](https://raw.githubusercontent.com/koldikov/git-deep-forge/main/images/marketplace/profile-picker.png)
+![picker](https://raw.githubusercontent.com/TermiteMotor/git-deep-forge/main/images/marketplace/profile-picker.png)
 
 ### Setting the profile selected to the repo
 
@@ -46,7 +46,7 @@ Click `Pick a profile` and then select a profile you need.
 
 When the extension loads up, it looks up the local git config and tries to match it with the profiles defined. If it finds a match, it selects the profile automatically (new behaviour). This behavior can be disabled in settings.
 
-![auto select](https://raw.githubusercontent.com/koldikov/git-deep-forge/main/images/marketplace/auto-select-profile-setting.png)
+![auto select](https://raw.githubusercontent.com/TermiteMotor/git-deep-forge/main/images/marketplace/auto-select-profile-setting.png)
 
 #### Manual selection of profile
 
@@ -58,11 +58,11 @@ Once you select a profile, the status bar text changes to selected profile name 
 
 If you want to apply the username and email defined in the selected profile to the current repository, click on profile name in the status bar (e.g `Work` ) and then select `Yes, apply` in the dialog [2 image below].
 
-![profile not in sync](https://raw.githubusercontent.com/koldikov/git-deep-forge/main/images/marketplace/repo-not-in-sync.png)
+![profile not in sync](https://raw.githubusercontent.com/TermiteMotor/git-deep-forge/main/images/marketplace/repo-not-in-sync.png)
 
 Once the repository's username and email are in sync, you will see warning color go away confirming that repository config is in sync with the profile selected.
 
-![repo in sync](https://raw.githubusercontent.com/koldikov/git-deep-forge/main/images/marketplace/repo-in-sync.png)
+![repo in sync](https://raw.githubusercontent.com/TermiteMotor/git-deep-forge/main/images/marketplace/repo-in-sync.png)
 
 ### Deleting a profile
 Open the Command Palette and type `git config user profiles` or `gcup` and select `Delete a profile`. You will be presented with a list of profiles to delete.
